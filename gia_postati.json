@@ -1,22 +1,21 @@
 {
   "postati": {
-    "https://www.theguardian.com/world/live/2026/nov/20/uk-eu-european-union-brexit-deal-andy-burnham-latest-news-updates": "2026-11-20T17:01:07.817850+00:00",
-    "https://www.france24.com/en/france-demonstrations-losing-steam-as-movement-enters-sixth-week": "2026-11-21T17:01:03.048956+00:00",
     "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected": "2026-11-22T17:01:05.775871+00:00",
     "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates": "2026-11-23T17:01:04.148526+00:00",
     "https://www.theguardian.com/business/2026/nov/24/uk-eu-made-in-europe-trade-cars-tariffs": "2026-11-24T17:01:03.286166+00:00",
     "https://www.theguardian.com/us-news/live/2026/nov/25/donald-trump-jensen-huang-nvidia-pardon-senate-hearing-iowa-abdul-el-sayed-latest-news-updates": "2026-11-25T17:01:13.354281+00:00",
     "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates": "2026-11-26T17:01:06.630563+00:00",
-    "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss": "2026-11-27T17:01:06.469376+00:00"
+    "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss": "2026-11-27T17:01:06.469376+00:00",
+    "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal": "2026-11-28T17:01:06.320800+00:00"
   },
-  "last_source": "BBC",
+  "last_source": "France 24",
   "ultimi_titoli": [
+    "netanyahu proposes rival eisenkot serve as first pm in rotating premiership",
     "canada s top court largely upholds quebec ban on religious symbols for public servants",
     "trump says he wants putin to pull back all military aggression in europe as it happened",
     "trump says pardon for nvidia boss huang always an option after accusations of breaking export laws us politics live",
     "irish plan offers burnham breakthrough on made in europe",
-    "trump says he spoke to nvidia board directly about jensen huang and insists ceo s return doesn t pose a national security risk live",
-    "cop31 climate talks break down as key deal rejected"
+    "trump says he spoke to nvidia board directly about jensen huang and insists ceo s return doesn t pose a national security risk live"
   ],
-  "ultimo_slot": "2026-11-27-18"
+  "ultimo_slot": "2026-11-28-18"
 }
