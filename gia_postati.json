@@ -6,16 +6,17 @@
     "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates": "2026-12-01T17:01:15.309543+00:00",
     "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates": "2026-12-02T17:01:07.350026+00:00",
     "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china": "2026-12-03T17:01:09.887048+00:00",
-    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss": "2026-12-04T17:01:06.743750+00:00"
+    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss": "2026-12-04T17:01:06.743750+00:00",
+    "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas": "2026-12-05T17:01:03.300947+00:00"
   },
-  "last_source": "BBC",
+  "last_source": "The Guardian",
   "ultimi_titoli": [
+    "person shot by ice officer in texas amid scrutiny of immigration enforcement",
     "trump defends jensen huang day after nvidia ceo s grilling in congress",
     "us lawmakers grill nvidia s jensen huang over affair with alleged chinese spy",
     "tories claim rosebank oilfield delay shows labour cannot be trusted to deliver energy security uk politics live",
     "chuck schumer wins closed door election to become next senate majority leader us politics live",
-    "congress returns ahead of nvidia hearings and democrats vote for senate leader us politics live",
-    "sanchez s political future hangs in balance as spain votes in high stakes election europe live"
+    "congress returns ahead of nvidia hearings and democrats vote for senate leader us politics live"
   ],
-  "ultimo_slot": "2026-12-04-18"
+  "ultimo_slot": "2026-12-05-18"
 }
