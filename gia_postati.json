@@ -6,16 +6,17 @@
     "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss": "2026-12-04T17:01:06.743750+00:00",
     "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas": "2026-12-05T17:01:03.300947+00:00",
     "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss": "2026-12-06T17:00:58.628123+00:00",
-    "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates": "2026-12-07T17:01:10.142440+00:00"
+    "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates": "2026-12-07T17:01:10.142440+00:00",
+    "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss": "2026-12-08T17:01:09.112681+00:00"
   },
-  "last_source": "The Guardian",
+  "last_source": "BBC",
   "ultimi_titoli": [
+    "far right takes power in german state for first time since world war two",
     "supreme court to hear arguments on parental rights in trans youth cases us politics live",
     "democratic senate leader chuck schumer will not seek re election in 2028",
     "person shot by ice officer in texas amid scrutiny of immigration enforcement",
     "trump defends jensen huang day after nvidia ceo s grilling in congress",
-    "us lawmakers grill nvidia s jensen huang over affair with alleged chinese spy",
-    "tories claim rosebank oilfield delay shows labour cannot be trusted to deliver energy security uk politics live"
+    "us lawmakers grill nvidia s jensen huang over affair with alleged chinese spy"
   ],
-  "ultimo_slot": "2026-12-07-18"
+  "ultimo_slot": "2026-12-08-18"
 }
