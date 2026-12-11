@@ -1,21 +1,21 @@
 {
   "postati": {
-    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss": "2026-12-04T17:01:06.743750+00:00",
     "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas": "2026-12-05T17:01:03.300947+00:00",
     "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss": "2026-12-06T17:00:58.628123+00:00",
     "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates": "2026-12-07T17:01:10.142440+00:00",
     "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss": "2026-12-08T17:01:09.112681+00:00",
     "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates": "2026-12-09T17:01:13.136028+00:00",
-    "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt": "2026-12-10T17:01:20.177288+00:00"
+    "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt": "2026-12-10T17:01:20.177288+00:00",
+    "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates": "2026-12-11T17:01:06.981224+00:00"
   },
-  "last_source": "France 24",
+  "last_source": "The Guardian",
   "ultimi_titoli": [
+    "senate races to pass funding bill ahead of government shutdown deadline farm bill passes house us politics live",
     "replay israel s eisenkot addresses knesset ahead of vote on new govt",
     "ed davey says cross party talks left him thinking leaders could find solution to social care crisis uk politics live",
     "far right takes power in german state for first time since world war two",
     "supreme court to hear arguments on parental rights in trans youth cases us politics live",
-    "democratic senate leader chuck schumer will not seek re election in 2028",
-    "person shot by ice officer in texas amid scrutiny of immigration enforcement"
+    "democratic senate leader chuck schumer will not seek re election in 2028"
   ],
-  "ultimo_slot": "2026-12-10-18"
+  "ultimo_slot": "2026-12-11-18"
 }
