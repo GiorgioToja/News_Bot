@@ -1,22 +1,22 @@
 {
   "postati": {
-    "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates": "2026-12-11T17:01:06.981224+00:00",
     "https://www.ansa.it/sito/notizie/topnews/2026/12/12/supermercati-gs-sciopero-a-natale-il-23-dicembre.-azienda-chiude-anche-il-24_004dd076-9bbf-4b9b-94f2-cf8b7eae2da8.html": "2026-12-12T17:01:04.815414+00:00",
     "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill": "2026-12-13T17:01:04.965280+00:00",
     "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely": "2026-12-14T17:01:07.929726+00:00",
     "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions": "2026-12-15T17:00:46.002800+00:00",
     "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates": "2026-12-16T17:00:47.638475+00:00",
     "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship": "2026-12-17T17:00:51.682973+00:00",
-    "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates": "2026-12-18T17:00:48.398512+00:00"
+    "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates": "2026-12-18T17:00:48.398512+00:00",
+    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss": "2026-12-19T17:00:43.906609+00:00"
   },
-  "last_source": "The Guardian",
+  "last_source": "BBC",
   "ultimi_titoli": [
+    "romania accuses russia of attacking three cargo ships in nato country s waters",
     "i sent 10 year plan to the king in advance says burnham uk politics live",
     "mark carney fined 100 for failing to disclose friendship with telesat ceo",
     "us supreme court will hear trump s bid to toss 83m judgment won by writer e jean carroll in defamation case live",
     "the afd is a completely irrational party kate connolly and philip oltermann answered your quesitons",
-    "live trump says g20 will discuss war trade and peace in opening remarks",
-    "stop uk democracy becoming arms race between billionaires ngos tell burnham"
+    "live trump says g20 will discuss war trade and peace in opening remarks"
   ],
-  "ultimo_slot": "2026-12-18-18"
+  "ultimo_slot": "2026-12-19-18"
 }
