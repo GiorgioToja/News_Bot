@@ -1,22 +1,21 @@
 {
   "postati": {
-    "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates": "2026-12-18T17:00:48.398512+00:00",
-    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss": "2026-12-19T17:00:43.906609+00:00",
     "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates": "2026-12-20T17:00:47.376995+00:00",
     "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit": "2026-12-21T17:00:47.721909+00:00",
     "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates": "2026-12-22T17:00:47.872216+00:00",
     "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote": "2026-12-23T17:00:52.053180+00:00",
     "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist": "2026-12-24T17:00:46.521814+00:00",
-    "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html": "2026-12-25T17:00:47.551179+00:00"
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html": "2026-12-25T17:00:47.551179+00:00",
+    "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting": "2026-12-26T17:00:48.747866+00:00"
   },
-  "last_source": "ANSA",
+  "last_source": "The Guardian",
   "ultimi_titoli": [
+    "campaigners urge government to fulfil manifesto promise to ban trail hunting in uk",
     "media ministro della difesa chiede al procuratore generale un indagine su netanyahu",
     "reform includes children s commissioner and shelter on anti party blocklist",
     "france s 2027 presidential election brought forward to avoid post may day vote",
     "new israeli pm arrives in florida for first meeting with trump to discuss iran and gaza live",
-    "eu and uk agree to suspend tariffs on each other s ev exports",
-    "israel security minister accuses netanyahu of inciting hatred against police amid anti government protests as it happened"
+    "eu and uk agree to suspend tariffs on each other s ev exports"
   ],
-  "ultimo_slot": "2026-12-25-18"
+  "ultimo_slot": "2026-12-26-18"
 }
