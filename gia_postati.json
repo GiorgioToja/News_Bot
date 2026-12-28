@@ -1,21 +1,21 @@
 {
   "postati": {
-    "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit": "2026-12-21T17:00:47.721909+00:00",
     "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates": "2026-12-22T17:00:47.872216+00:00",
     "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote": "2026-12-23T17:00:52.053180+00:00",
     "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist": "2026-12-24T17:00:46.521814+00:00",
     "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html": "2026-12-25T17:00:47.551179+00:00",
     "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting": "2026-12-26T17:00:48.747866+00:00",
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-27T17:00:48.104561+00:00"
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-27T17:00:48.104561+00:00",
+    "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba": "2026-12-28T17:00:48.168423+00:00"
   },
-  "last_source": "BBC",
+  "last_source": "The Guardian",
   "ultimi_titoli": [
+    "first thing trump says us has attacked cuba",
     "funeral taking place for hezbollah commander killed in israeli strike",
     "campaigners urge government to fulfil manifesto promise to ban trail hunting in uk",
     "media ministro della difesa chiede al procuratore generale un indagine su netanyahu",
     "reform includes children s commissioner and shelter on anti party blocklist",
-    "france s 2027 presidential election brought forward to avoid post may day vote",
-    "new israeli pm arrives in florida for first meeting with trump to discuss iran and gaza live"
+    "france s 2027 presidential election brought forward to avoid post may day vote"
   ],
-  "ultimo_slot": "2026-12-27-18"
+  "ultimo_slot": "2026-12-28-18"
 }
