@@ -1,22 +1,22 @@
 {
   "postati": {
-    "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote": "2026-12-23T17:00:52.053180+00:00",
     "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist": "2026-12-24T17:00:46.521814+00:00",
     "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html": "2026-12-25T17:00:47.551179+00:00",
     "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting": "2026-12-26T17:00:48.747866+00:00",
     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-27T17:00:48.104561+00:00",
     "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba": "2026-12-28T17:00:48.168423+00:00",
     "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting": "2026-12-29T17:00:45.811642+00:00",
-    "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss": "2026-12-30T17:00:46.691975+00:00"
+    "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss": "2026-12-30T17:00:46.691975+00:00",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/31/il-sindaco-di-kiev-a-nardella-pd-non-ci-dimenticate_018f107f-2f18-4ccb-a66c-919c622c83cd.html": "2026-12-31T17:00:43.681137+00:00"
   },
-  "last_source": "BBC",
+  "last_source": "ANSA",
   "ultimi_titoli": [
+    "il sindaco di kiev a nardella pd non ci dimenticate",
     "russia and ukraine carry out deadly strikes ahead of new year ceasefire",
     "us doubles down on claim cuba attack was to protect american homeland as un chief russia and china condemn strikes live",
     "first thing trump says us has attacked cuba",
     "funeral taking place for hezbollah commander killed in israeli strike",
-    "campaigners urge government to fulfil manifesto promise to ban trail hunting in uk",
-    "media ministro della difesa chiede al procuratore generale un indagine su netanyahu"
+    "campaigners urge government to fulfil manifesto promise to ban trail hunting in uk"
   ],
-  "ultimo_slot": "2026-12-30-18"
+  "ultimo_slot": "2026-12-31-18"
 }
